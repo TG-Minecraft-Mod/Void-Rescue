@@ -1,0 +1,44 @@
+# VoidRescue configuration
+# Modes: SPAWN, LAST_SAFE, SKY_LOOP, COMMAND
+# MiniMessage formatting supported for all chat/actionbar/title strings.
+
+enabled: true
+bypass-creative: false
+bypass-spectator: true
+protect-void-damage: true
+grace-ticks: 40
+
+messages:
+  prefix: "<gradient:#56d8ff:#a87bff><bold>VoidRescue</bold></gradient> <dark_gray>|</dark_gray> "
+  no-permission: "<red>You do not have permission to do that.</red>"
+  reloaded: "<green>Configuration reloaded.</green>"
+  player-only: "<red>This subcommand can only be run by a player.</red>"
+
+defaults:
+  enabled: false
+  mode: SPAWN
+  trigger-y: -64.0
+  cooldown-ms: 1500
+  cancel-fall-damage: true
+  sky-loop-y: 320.0
+  sky-loop-slow-falling-seconds: 4
+  message: "<gray>You slipped into the void and were rescued!</gray>"
+  actionbar: "<aqua>Rescued from the void</aqua>"
+  title: ""
+  subtitle: ""
+  sound:
+    key: "entity.enderman.teleport"
+    volume: 0.8
+    pitch: 1.15
+  commands: []
+
+worlds:
+  world:
+    enabled: true
+    mode: SPAWN
+    trigger-y: -64.0
+  world_the_end:
+    enabled: true
+    mode: LAST_SAFE
+    trigger-y: -16.0
+    message: "<light_purple>The void pulled you back to solid ground!</light_purple>"

@@ -1,0 +1,26 @@
+name: VoidRescue
+version: "${version}"
+main: dev.guardians.voidrescue.VoidRescuePlugin
+description: Per-world void-fall rescue and respawn router with safe-block fallback, sky-loop, commands, and MiniMessage feedback.
+author: TG
+website: https://github.com/TG-Minecraft-Mod/VoidRescue
+api-version: '1.21'
+folia-supported: true
+
+commands:
+  voidrescue:
+    description: Manage VoidRescue per-world void protection settings.
+    usage: /voidrescue <help|info|setspawn|setmode|sety|setsound|enable|disable|test|reload>
+    aliases: [vr]
+    permission: voidrescue.use
+
+permissions:
+  voidrescue.use:
+    description: View VoidRescue help and world status.
+    default: true
+  voidrescue.admin:
+    description: Configure VoidRescue worlds, spawns, modes, sounds, and reload config.
+    default: op
+  voidrescue.bypass:
+    description: Bypass void rescue handling.
+    default: false
