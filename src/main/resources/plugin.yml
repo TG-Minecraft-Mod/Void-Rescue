@@ -3,7 +3,7 @@ version: "${version}"
 main: dev.guardians.voidrescue.VoidRescuePlugin
 description: Per-world void-fall rescue and respawn router with safe-block fallback, sky-loop, commands, and MiniMessage feedback.
 author: TG
-website: https://github.com/TG-Minecraft-Mod/VoidRescue
+website: https://github.com/TG-Minecraft-Mod/Void-Rescue
 api-version: '1.21'
 folia-supported: true
 

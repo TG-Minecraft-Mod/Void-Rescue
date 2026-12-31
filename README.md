@@ -36,7 +36,7 @@ Output JAR: `build/libs/voidrescue-paper-0.1.0-mc1.21-26.4.1.jar`.
 
 ## Bugs & Credits
 
-Report bugs on [GitHub Issues](https://github.com/TG-Minecraft-Mod/VoidRescue/issues) or [Discord](https://discord.gg/wQ7ec6Jrbq).
+Report bugs on [GitHub Issues](https://github.com/TG-Minecraft-Mod/Void-Rescue/issues) or [Discord](https://discord.gg/wQ7ec6Jrbq).
 Made by TG. Inspired by [VoidSpawn](https://www.spigotmc.org/resources/voidspawn.19350/) (MIT). Licensed under MIT.
 
 NOT AN OFFICIAL MINECRAFT PRODUCT. NOT APPROVED BY OR ASSOCIATED WITH MOJANG OR MICROSOFT
