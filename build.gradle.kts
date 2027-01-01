@@ -3,7 +3,7 @@ plugins {
 }
 
 group = "dev.guardians.voidrescue"
-version = "0.1.0"
+version = "0.1.1"
 
 repositories {
     mavenCentral()
@@ -28,6 +28,7 @@ tasks {
     }
 
     processResources {
+        inputs.property("version", project.version)
         filesMatching("plugin.yml") {
             expand("version" to project.version)
         }

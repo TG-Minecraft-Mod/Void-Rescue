@@ -93,6 +93,8 @@ public final class SafeSpotTracker {
     static boolean isPassableAir(String name, boolean solid) {
         if (solid || name == null) return false;
         return !name.equals("LAVA")
+            && !name.equals("POWDER_SNOW")
+            && !name.equals("SWEET_BERRY_BUSH")
             && !name.equals("FIRE")
             && !name.equals("SOUL_FIRE")
             && !name.equals("WITHER_ROSE");

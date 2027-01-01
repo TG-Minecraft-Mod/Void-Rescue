@@ -32,7 +32,7 @@ Requires JDK 25 (targets Java 21 bytecode so one JAR runs on Paper `1.21.x` and 
 ./gradlew build
 ```
 
-Output JAR: `build/libs/void_rescue-paper-0.1.0-mc1.21-26.4.1.jar`.
+Output JAR: `build/libs/void_rescue-paper-0.1.1-mc1.21-26.4.1.jar`.
 
 ## Bugs & Credits
 

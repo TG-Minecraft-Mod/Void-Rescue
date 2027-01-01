@@ -51,6 +51,8 @@ final class VoidRescueTest {
         assertTrue(SafeSpotTracker.isPassableAir("AIR", false));
         assertTrue(SafeSpotTracker.isPassableAir("WATER", false));
         assertFalse(SafeSpotTracker.isPassableAir("LAVA", false));
+        assertFalse(SafeSpotTracker.isPassableAir("SWEET_BERRY_BUSH", false));
+        assertFalse(SafeSpotTracker.isPassableAir("POWDER_SNOW", false));
         assertFalse(SafeSpotTracker.isPassableAir("STONE", true));
     }
 

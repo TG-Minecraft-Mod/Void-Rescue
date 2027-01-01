@@ -49,10 +49,9 @@ public final class RescueService {
 
         Location origin = player.getLocation().clone();
         if (rule.mode() == RescueMode.COMMAND) {
-            runCommands(player, origin, rule.commands());
-            Location spawn = resolveSpawn(player.getWorld(), rule);
-            if (rule.spawn() != null && spawn != null) {
-                teleportSafe(player, spawn, rule, false);
+            boolean dispatched = runCommands(player, origin, rule.commands());
+            if (rule.spawn() != null || !dispatched) {
+                teleportSafe(player, resolveSpawn(origin.getWorld(), rule), rule, false);
             } else {
                 sendFeedback(player, rule);
             }
@@ -135,23 +134,29 @@ public final class RescueService {
         );
     }
 
-    private void runCommands(Player player, Location origin, List<String> commands) {
+    private boolean runCommands(Player player, Location origin, List<String> commands) {
+        boolean dispatched = false;
         for (String raw : commands) {
             String expanded = expandPlaceholders(raw, player.getName(), origin.getWorld().getName(),
                 origin.getBlockX(), origin.getBlockY(), origin.getBlockZ());
             if (expanded.isBlank()) continue;
             if (expanded.toLowerCase(Locale.ROOT).startsWith("player:")) {
                 String cmd = expanded.substring("player:".length()).trim();
-                if (!cmd.isEmpty()) player.performCommand(cmd);
+                if (!cmd.isEmpty()) {
+                    player.performCommand(cmd);
+                    dispatched = true;
+                }
             } else {
                 String cmd = expanded.toLowerCase(Locale.ROOT).startsWith("console:")
                     ? expanded.substring("console:".length()).trim()
                     : expanded.trim();
                 if (!cmd.isEmpty()) {
                     runGlobal(() -> Bukkit.dispatchCommand(Bukkit.getConsoleSender(), cmd));
+                    dispatched = true;
                 }
             }
         }
+        return dispatched;
     }
 
     public static String expandPlaceholders(String template, String playerName, String worldName, int x, int y, int z) {
