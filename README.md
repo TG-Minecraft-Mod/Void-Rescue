@@ -1,4 +1,4 @@
-# VoidRescue
+# Void Rescue
 
 Per-world void-fall rescue and respawn router for **Paper**, **Purpur**, and **Folia** (`1.21+`, zero NMS).
 
@@ -19,7 +19,7 @@ Per-world void-fall rescue and respawn router for **Paper**, **Purpur**, and **F
 | `/vr setmode <world> <mode>` | `voidrescue.admin` | Set `spawn`, `last_safe`, `sky_loop`, or `command` |
 | `/vr sety <world> <y>` | `voidrescue.admin` | Set trigger Y threshold |
 | `/vr setsound <world> <key\|off>` | `voidrescue.admin` | Set or disable rescue sound |
-| `/vr enable\|disable <world>` | `voidrescue.admin` | Toggle VoidRescue for a world |
+| `/vr enable\|disable <world>` | `voidrescue.admin` | Toggle Void Rescue for a world |
 | `/vr test` | `voidrescue.admin` | Test rescue on yourself immediately |
 | `/vr reload` | `voidrescue.admin` | Reload `config.yml` |
 | *(bypass)* | `voidrescue.bypass` | Skip void rescue |
@@ -32,7 +32,7 @@ Requires JDK 25 (targets Java 21 bytecode so one JAR runs on Paper `1.21.x` and 
 ./gradlew build
 ```
 
-Output JAR: `build/libs/voidrescue-paper-0.1.0-mc1.21-26.4.1.jar`.
+Output JAR: `build/libs/void_rescue-paper-0.1.0-mc1.21-26.4.1.jar`.
 
 ## Bugs & Credits
 

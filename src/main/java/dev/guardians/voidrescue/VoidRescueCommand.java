@@ -169,7 +169,7 @@ public final class VoidRescueCommand implements CommandExecutor, TabCompleter {
             return true;
         }
         plugin.setWorldValue(worldName, "enabled", enabled);
-        send(sender, "<green>VoidRescue " + (enabled ? "enabled" : "disabled")
+        send(sender, "<green>Void Rescue " + (enabled ? "enabled" : "disabled")
             + " in <white>" + worldName + "</white>.</green>");
         return true;
     }

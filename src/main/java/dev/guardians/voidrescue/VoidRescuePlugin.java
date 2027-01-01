@@ -8,7 +8,7 @@ import org.bukkit.configuration.ConfigurationSection;
 import org.bukkit.configuration.file.FileConfiguration;
 import org.bukkit.plugin.java.JavaPlugin;
 
-/** VoidRescue main Paper/Purpur/Folia plugin class. */
+/** Void Rescue main Paper/Purpur/Folia plugin class. */
 public final class VoidRescuePlugin extends JavaPlugin {
     private final SafeSpotTracker tracker = new SafeSpotTracker();
     private final Map<String, WorldRule> rules = new ConcurrentHashMap<>();
@@ -41,13 +41,13 @@ public final class VoidRescuePlugin extends JavaPlugin {
         cmd.setExecutor(executor);
         cmd.setTabCompleter(executor);
 
-        getLogger().info("VoidRescue v" + getPluginMeta().getVersion() + " enabled (" + rules.size() + " configured world rule(s)).");
+        getLogger().info("Void Rescue v" + getPluginMeta().getVersion() + " enabled (" + rules.size() + " configured world rule(s)).");
     }
 
     @Override
     public void onDisable() {
         tracker.clearAll();
-        getLogger().info("VoidRescue disabled.");
+        getLogger().info("Void Rescue disabled.");
     }
 
     public void reloadRules() {
@@ -59,7 +59,7 @@ public final class VoidRescuePlugin extends JavaPlugin {
         protectVoidDamage = c.getBoolean("protect-void-damage", true);
         graceTicks = Math.max(0, c.getInt("grace-ticks", 40));
 
-        prefix = c.getString("messages.prefix", "<aqua>VoidRescue</aqua> <gray>|</gray> ");
+        prefix = c.getString("messages.prefix", "<aqua>Void Rescue</aqua> <gray>|</gray> ");
         msgNoPermission = c.getString("messages.no-permission", "<red>No permission.</red>");
         msgReloaded = c.getString("messages.reloaded", "<green>Configuration reloaded.</green>");
         msgPlayerOnly = c.getString("messages.player-only", "<red>Players only.</red>");

@@ -1,4 +1,4 @@
-# VoidRescue configuration
+# Void Rescue configuration
 # Modes: SPAWN, LAST_SAFE, SKY_LOOP, COMMAND
 # MiniMessage formatting supported for all chat/actionbar/title strings.
 
@@ -9,7 +9,7 @@ protect-void-damage: true
 grace-ticks: 40
 
 messages:
-  prefix: "<gradient:#56d8ff:#a87bff><bold>VoidRescue</bold></gradient> <dark_gray>|</dark_gray> "
+  prefix: "<gradient:#56d8ff:#a87bff><bold>Void Rescue</bold></gradient> <dark_gray>|</dark_gray> "
   no-permission: "<red>You do not have permission to do that.</red>"
   reloaded: "<green>Configuration reloaded.</green>"
   player-only: "<red>This subcommand can only be run by a player.</red>"

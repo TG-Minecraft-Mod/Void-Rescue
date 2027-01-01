@@ -1,1 +1,1 @@
-rootProject.name = "voidrescue"
+rootProject.name = "void_rescue"

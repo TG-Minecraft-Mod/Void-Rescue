@@ -34,7 +34,7 @@ tasks {
     }
 
     jar {
-        archiveFileName.set("voidrescue-paper-${project.version}-mc1.21-26.4.1.jar")
+        archiveFileName.set("void_rescue-paper-${project.version}-mc1.21-26.4.1.jar")
     }
 
     test {

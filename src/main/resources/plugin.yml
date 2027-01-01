@@ -1,4 +1,4 @@
-name: VoidRescue
+name: Void_Rescue
 version: "${version}"
 main: dev.guardians.voidrescue.VoidRescuePlugin
 description: Per-world void-fall rescue and respawn router with safe-block fallback, sky-loop, commands, and MiniMessage feedback.
@@ -9,17 +9,17 @@ folia-supported: true
 
 commands:
   voidrescue:
-    description: Manage VoidRescue per-world void protection settings.
+    description: Manage Void Rescue per-world void protection settings.
     usage: /voidrescue <help|info|setspawn|setmode|sety|setsound|enable|disable|test|reload>
     aliases: [vr]
     permission: voidrescue.use
 
 permissions:
   voidrescue.use:
-    description: View VoidRescue help and world status.
+    description: View Void Rescue help and world status.
     default: true
   voidrescue.admin:
-    description: Configure VoidRescue worlds, spawns, modes, sounds, and reload config.
+    description: Configure Void Rescue worlds, spawns, modes, sounds, and reload config.
     default: op
   voidrescue.bypass:
     description: Bypass void rescue handling.
